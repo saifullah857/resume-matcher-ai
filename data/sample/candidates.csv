@@ -1,0 +1,301 @@
+candidate_id,target_role,education,experience_years,is_fresh_graduate,skills,created_at
+C0001,Frontend Developer,BS Information Technology,6,0,js; React.js; Pandas; LangChain,2026-01-29T01:56:10
+C0002,Data Analyst,MS Computer Science,0,1,Excel; structured query language; Stats; Pandas; Python 3; Power BI; Natural Language Processing; DEEP LEARNING,2026-04-12T04:36:45
+C0003,ML Engineer,MS Computer Science,8,0,tf; DL; SQL; REST; lang chain,2026-06-20T14:03:30
+C0004,Data Analyst,BS Software Engineering,1,0,Pandas; Python 3; Stats; Postgres; Structured Query Language; Machine Learning,2026-03-03T14:16:18
+C0005,ML Engineer,BS Software Engineering,3,0,TENSORFLOW; ML; Git/GitHub; Python 3; torch,2026-06-11T00:33:46
+C0006,Data Analyst,BS Information Technology,4,0,Pandas; Stats; PowerBI; Python,2026-02-24T17:55:31
+C0007,AI Engineer,MS Computer Science,3,0,FASTAPI; NLP; PostgreSQL; JS,2026-03-25T22:25:30
+C0008,Data Analyst,BS Computer Science,4,0,MS Excel; STATISTICS; pandas; git/github; NLP,2026-05-26T14:24:29
+C0009,ML Engineer,MS Computer Science,7,0,Deep Learning; TensorFlow,2026-05-12T09:39:28
+C0010,Frontend Developer,BS Software Engineering,0,1,REST APIs; NodeJS; Git; JS,2026-03-04T00:16:47
+C0011,Backend Developer,MS Computer Science,7,0,Amazon Web Services; Fast API; Node.js; Git/GitHub; PostgreSQL,2026-06-20T06:04:42
+C0012,Backend Developer,MS Computer Science,4,0,Node; python 3; GIT; sklearn,2026-02-12T16:19:56
+C0013,Frontend Developer,BS Computer Science,4,0,rest; Git/GitHub; Fast API,2026-03-26T21:35:28
+C0014,AI Engineer,BS Information Technology,5,0,Python; git; LangChain; RESTful APIs; Fast API; torch; MS Excel,2026-03-25T18:38:27
+C0015,Frontend Developer,BS Information Technology,8,0,JavaScript; React.js; Node; Git; restful apis,2026-06-04T19:51:49
+C0016,Frontend Developer,BS Data Science,8,0,JS; Node.js; REST; GIT/GITHUB; React.js,2026-06-08T01:40:20
+C0017,Frontend Developer,BS Data Science,4,0,NodeJS; RESTful APIs; Git/GitHub; pandas; RAG,2026-06-06T15:27:19
+C0018,Data Analyst,BS Information Technology,7,0,Statistics; postgres; python3; PowerBI; Pandas; Excel; Deep Learning,2026-03-12T05:03:06
+C0019,AI Engineer,BS Computer Science,1,0,fast api; rag; Machine Learning; js,2026-06-20T16:19:44
+C0020,Backend Developer,MS Computer Science,0,1,SQL; Git; python3; Postgres; pandas; Lang Chain,2026-05-10T10:48:14
+C0021,ML Engineer,MS Computer Science,4,0,PyTorch; TENSORFLOW; Lang Chain; Power BI,2026-06-19T03:20:14
+C0022,Frontend Developer,BS Data Science,5,0,React.js; javascript,2026-03-20T11:11:30
+C0023,Backend Developer,BS Software Engineering,0,1,Git/GitHub; Fast API; Postgres; AWS; Python; SQL; RAG,2026-03-10T01:58:18
+C0024,Frontend Developer,MS Computer Science,0,1,RESTful APIs; Node.js; Git,2026-01-03T08:15:56
+C0025,ML Engineer,BS Software Engineering,0,1,TensorFlow; python3; ML; JS,2026-02-20T10:57:47
+C0026,Frontend Developer,MS Computer Science,5,0,JavaScript; Node; React; git; power bi; Pandas,2026-04-09T01:29:39
+C0027,Frontend Developer,BS Software Engineering,2,0,JS; NodeJS; Git/GitHub; PyTorch; Lang Chain,2026-04-11T19:38:01
+C0028,Backend Developer,BS Information Technology,5,0,Python 3; SQL; NLP,2026-06-25T13:24:52
+C0029,AI Engineer,BS Software Engineering,4,0,PYTHON3; git/github; REST; Lang Chain; torch,2026-05-11T17:45:10
+C0030,Frontend Developer,BS Information Technology,0,1,NODE; REST; javascript; ReactJS; Git; lang chain; TORCH,2026-02-06T09:01:23
+C0031,Backend Developer,BS Software Engineering,7,0,Python 3; AWS; sql; Node; PostgreSQL,2026-03-29T15:49:33
+C0032,AI Engineer,BS Software Engineering,8,0,git; Lang Chain; rest apis; natural language processing; Python; ML; tensorflow,2026-06-16T22:58:09
+C0033,Data Analyst,BS Computer Science,5,0,python3; MS Excel; Power BI; structured query language; Pandas; DL,2026-06-10T16:22:34
+C0034,AI Engineer,BS Computer Science,8,0,PyTorch; natural language processing; Fast API; Pandas,2026-04-12T07:43:53
+C0035,AI Engineer,BS Software Engineering,0,1,Natural Language Processing; retrieval augmented generation,2026-04-04T20:40:48
+C0036,ML Engineer,BS Information Technology,8,0,TensorFlow; AWS; Git/GitHub; PyTorch; NODE,2026-01-21T01:03:26
+C0037,AI Engineer,BS Data Science,8,0,LangChain; FAST API; rest; DL,2026-01-23T15:50:54
+C0038,AI Engineer,BS Data Science,6,0,retrieval augmented generation; python3; LangChain,2026-04-04T14:31:50
+C0039,Frontend Developer,BS Information Technology,8,0,JAVASCRIPT; ReactJS; rest; ML,2026-04-02T23:31:55
+C0040,Data Analyst,BS Software Engineering,6,0,Excel; Pandas; TF,2026-05-02T13:02:14
+C0041,ML Engineer,BS Software Engineering,0,1,torch; scikit-learn; STRUCTURED QUERY LANGUAGE; Amazon Web Services,2026-04-27T12:58:30
+C0042,AI Engineer,BS Data Science,7,0,Lang Chain; torch; NLP,2026-03-16T12:40:37
+C0043,Frontend Developer,BS Software Engineering,5,0,REST APIs; Node.js; PYTORCH; power bi,2026-01-29T12:57:44
+C0044,Backend Developer,MS Computer Science,6,0,Git/GitHub; Node; Amazon Web Services; SQL; REST; POSTGRES,2026-04-22T03:27:07
+C0045,ML Engineer,BS Information Technology,6,0,python 3; Git/GitHub; SQL; Natural Language Processing,2026-01-22T08:43:54
+C0046,Data Analyst,BS Information Technology,0,1,SQL; ms excel; Pandas; Stats; RESTful APIs; Git,2026-02-11T12:36:54
+C0047,ML Engineer,BS Data Science,5,0,AWS; Scikit Learn; torch; TensorFlow,2026-05-31T04:39:22
+C0048,Data Analyst,MS Computer Science,4,0,POWER BI; Stats; RESTful APIs; sklearn,2026-03-09T22:37:09
+C0049,Backend Developer,BS Software Engineering,4,0,Git; POSTGRES; NODE; REST; Amazon Web Services; Python; PowerBI,2026-03-16T13:35:47
+C0050,Backend Developer,BS Software Engineering,4,0,sql; python3; Git/GitHub; AWS; dl,2026-04-08T04:54:11
+C0051,Data Analyst,BS Data Science,4,0,Pandas; Power BI; react.js; Lang Chain,2026-02-04T10:37:21
+C0052,ML Engineer,BS Computer Science,4,0,torch; python3; SQL; Amazon Web Services; Lang Chain; React.js,2026-03-01T02:23:27
+C0053,Backend Developer,BS Computer Science,2,0,Fast API; Git; JS; deep learning,2026-06-17T21:57:35
+C0054,Frontend Developer,MS Computer Science,0,1,js; REST APIs; Natural Language Processing,2026-01-09T04:54:48
+C0055,AI Engineer,MS Computer Science,8,0,langchain; pytorch; Fast API; GIT/GITHUB; REST APIs; Power BI,2026-05-18T00:10:54
+C0056,Frontend Developer,BS Information Technology,0,1,React.js; Git/GitHub,2026-02-01T16:16:37
+C0057,Frontend Developer,BS Computer Science,7,0,JavaScript; REACT.JS; Structured Query Language; LangChain,2026-04-13T19:46:02
+C0058,Backend Developer,MS Computer Science,0,1,PostgreSQL; FASTAPI; git/github; restful apis; Python 3; TF,2026-05-24T22:08:30
+C0059,Frontend Developer,BS Software Engineering,6,0,REST APIs; Node; js; git/github; React.js,2026-01-23T19:45:51
+C0060,ML Engineer,BS Data Science,0,1,Structured Query Language; Git/GitHub; Deep Learning; machine learning; NLP,2026-04-19T01:36:51
+C0061,AI Engineer,BS Software Engineering,5,0,REST APIs; PYTHON; Lang Chain; NLP,2026-05-19T03:09:48
+C0062,Backend Developer,MS Computer Science,2,0,Git; NodeJS; Excel,2026-03-31T13:23:33
+C0063,Frontend Developer,BS Software Engineering,0,1,JS; Git/GitHub; NodeJS; RESTFUL APIS; React.js; Amazon Web Services; python3,2026-03-25T19:59:47
+C0064,ML Engineer,BS Software Engineering,0,1,scikit-learn; Machine Learning; Retrieval Augmented Generation; Postgres,2026-05-07T03:00:00
+C0065,Backend Developer,BS Computer Science,4,0,Postgres; REST APIs; sql; natural language processing,2026-01-19T01:11:39
+C0066,AI Engineer,BS Software Engineering,1,0,FastAPI; LANG CHAIN; Stats; JS,2026-05-09T19:56:59
+C0067,AI Engineer,BS Computer Science,0,1,git/github; Natural Language Processing; scikit-learn; ReactJS,2026-02-14T12:24:57
+C0068,ML Engineer,BS Information Technology,0,1,Python; Deep Learning; AWS; TF; Scikit Learn; PostgreSQL; Excel,2026-06-29T21:18:16
+C0069,Frontend Developer,BS Data Science,4,0,git; ReactJS; Power BI; Pandas,2026-06-10T22:54:15
+C0070,Frontend Developer,BS Software Engineering,1,0,REST; JS,2026-03-29T09:41:20
+C0071,Backend Developer,BS Computer Science,0,1,Structured Query Language; python 3,2026-02-27T18:34:46
+C0072,AI Engineer,MS Computer Science,0,1,restful apis; PyTorch,2026-01-13T01:46:21
+C0073,Backend Developer,BS Computer Science,6,0,REST APIs; PostgreSQL; Python; Node; structured query language; ReactJS,2026-06-18T05:18:02
+C0074,Backend Developer,BS Software Engineering,4,0,Fast API; GIT; Structured Query Language; AWS; python 3; NODEJS,2026-03-03T16:12:18
+C0075,Backend Developer,BS Information Technology,0,1,Fast API; Amazon Web Services; NLP,2026-04-12T11:02:59
+C0076,ML Engineer,MS Computer Science,0,1,Structured Query Language; scikit-learn; TORCH; DEEP LEARNING; TensorFlow; ReactJS; Lang Chain,2026-04-29T00:26:14
+C0077,Data Analyst,BS Computer Science,2,0,Pandas; Excel; RAG,2026-02-09T07:21:17
+C0078,Backend Developer,BS Software Engineering,4,0,PostgreSQL; FastAPI; Amazon Web Services; REST APIs,2026-01-18T20:53:27
+C0079,AI Engineer,BS Information Technology,0,1,Natural Language Processing; Fast API; Lang Chain; python3; RAG; PyTorch; Deep Learning,2026-03-03T01:04:03
+C0080,AI Engineer,BS Computer Science,0,1,Lang Chain; Natural Language Processing; RAG; torch; GIT; AWS,2026-01-07T14:01:19
+C0081,Data Analyst,MS Computer Science,8,0,Pandas; Postgres; statistics; SQL; Python 3; excel; FastAPI,2026-01-31T07:29:24
+C0082,ML Engineer,BS Information Technology,8,0,TF; Amazon Web Services; dl; Python; scikit-learn; REST,2026-04-21T18:08:29
+C0083,Backend Developer,BS Computer Science,0,1,Structured Query Language; node; REST; Fast API; amazon web services; Postgres,2026-05-20T23:10:59
+C0084,Data Analyst,BS Information Technology,0,1,SQL; powerbi; Statistics; PYTHON3; Postgres,2026-05-11T20:36:28
+C0085,Data Analyst,BS Information Technology,0,1,SQL; Power BI; Retrieval Augmented Generation,2026-06-01T12:34:41
+C0086,AI Engineer,BS Information Technology,2,0,rest apis; NLP; lang chain; python3; GIT; torch; pandas,2026-05-02T04:23:47
+C0087,Data Analyst,BS Data Science,4,0,POWER BI; Python; stats; Postgres; Pandas; dl; TensorFlow,2026-05-02T02:13:36
+C0088,Data Analyst,BS Data Science,4,0,Postgres; Structured Query Language; Statistics; Pandas; Git; RAG,2026-05-31T23:35:31
+C0089,Frontend Developer,BS Software Engineering,0,1,RESTFUL APIS; REACT; Node; JavaScript; Git/GitHub; Retrieval Augmented Generation; Python,2026-02-08T21:42:19
+C0090,ML Engineer,BS Information Technology,7,0,scikit-learn; aws; TensorFlow; DL; Structured Query Language; pytorch; restful apis,2026-04-07T20:01:20
+C0091,Backend Developer,MS Computer Science,0,1,REST; Node.js; SQL; git/github; amazon web services; ML; Excel,2026-03-09T06:08:39
+C0092,Data Analyst,BS Software Engineering,8,0,MS EXCEL; SQL; Stats; Retrieval Augmented Generation,2026-01-10T00:44:25
+C0093,AI Engineer,BS Information Technology,7,0,RETRIEVAL AUGMENTED GENERATION; langchain; Fast API; nlp; REST APIs; Python 3; PowerBI; SQL,2026-04-22T00:50:58
+C0094,Data Analyst,BS Software Engineering,0,1,SQL; PANDAS; postgres; MS Excel; Statistics; PowerBI,2026-05-14T20:57:36
+C0095,AI Engineer,BS Computer Science,5,0,RETRIEVAL AUGMENTED GENERATION; LANGCHAIN; Git/GitHub; Fast API; Python; NLP,2026-01-06T03:52:19
+C0096,Data Analyst,MS Computer Science,5,0,SQL; MS Excel; stats; Python; POSTGRES; aws,2026-02-18T01:37:32
+C0097,ML Engineer,BS Computer Science,0,1,scikit-learn; PyTorch; ml; TensorFlow; RAG,2026-06-11T01:29:06
+C0098,ML Engineer,BS Software Engineering,5,0,python3; TENSORFLOW; Machine Learning; aws; RESTful APIs; MS Excel,2026-06-22T19:39:49
+C0099,Data Analyst,MS Computer Science,5,0,Power BI; STATS; sql; Python; Pandas; PostgreSQL; Git/GitHub,2026-01-21T18:45:44
+C0100,Data Analyst,BS Software Engineering,7,0,Statistics; Power BI; MS Excel; postgres; python3; Structured Query Language; tensorflow,2026-02-14T02:32:16
+C0101,Data Analyst,BS Software Engineering,4,0,PANDAS; postgresql; fast api; rag,2026-02-12T13:17:05
+C0102,ML Engineer,BS Data Science,0,1,torch; python3; Scikit Learn; Stats; NLP,2026-06-08T07:11:09
+C0103,Backend Developer,BS Computer Science,1,0,NodeJS; Git/GitHub; REST APIs; Amazon Web Services; rag; natural language processing,2026-06-07T21:01:10
+C0104,ML Engineer,BS Software Engineering,0,1,scikit-learn; MACHINE LEARNING,2026-02-23T21:40:28
+C0105,Frontend Developer,BS Information Technology,8,0,REST APIS; JS; NodeJS; GIT; SQL; PostgreSQL,2026-01-01T07:37:45
+C0106,AI Engineer,BS Computer Science,2,0,Natural Language Processing; pytorch; Deep Learning,2026-02-26T12:33:51
+C0107,ML Engineer,BS Information Technology,2,0,Git/GitHub; Amazon Web Services; TF; DL; postgresql; POWERBI,2026-05-28T17:51:58
+C0108,Frontend Developer,BS Data Science,2,0,Node; restful apis; PyTorch,2026-04-08T15:21:36
+C0109,Frontend Developer,BS Software Engineering,0,1,Git/GitHub; js; React.js; NodeJS,2026-02-04T11:37:48
+C0110,Frontend Developer,BS Computer Science,0,1,Git/GitHub; react; REST; ML,2026-04-18T21:22:35
+C0111,AI Engineer,BS Computer Science,7,0,LangChain; REST; RAG; PyTorch; Node,2026-02-04T08:18:01
+C0112,ML Engineer,MS Computer Science,0,1,structured query language; PyTorch; NLP,2026-05-11T08:50:04
+C0113,ML Engineer,MS Computer Science,6,0,AMAZON WEB SERVICES; PyTorch; Git/GitHub; power bi; Node,2026-04-04T23:40:30
+C0114,Data Analyst,MS Computer Science,7,0,PostgreSQL; excel; STATS; Pandas; Power BI; JS; AWS,2026-05-30T16:02:39
+C0115,ML Engineer,BS Software Engineering,8,0,Deep Learning; Git; python3; pandas; RAG,2026-06-30T04:29:57
+C0116,Backend Developer,BS Data Science,3,0,Python; Structured Query Language; Node; FASTAPI; RESTful APIs; Git,2026-03-17T10:17:12
+C0117,Frontend Developer,BS Computer Science,5,0,RESTful APIs; javascript; git; React.js; scikit-learn,2026-05-11T17:28:49
+C0118,ML Engineer,BS Information Technology,6,0,torch; aws; Retrieval Augmented Generation; Natural Language Processing,2026-02-19T00:36:15
+C0119,ML Engineer,BS Software Engineering,6,0,PyTorch; STRUCTURED QUERY LANGUAGE,2026-02-24T03:54:54
+C0120,Frontend Developer,BS Software Engineering,7,0,react.js; Git/GitHub; Node; REST; JS; Fast API,2026-02-07T06:34:31
+C0121,AI Engineer,BS Computer Science,6,0,RAG; python 3; RESTFUL APIS; torch; natural language processing; Machine Learning; Pandas,2026-02-05T10:07:06
+C0122,Data Analyst,BS Computer Science,0,1,Power BI; Statistics; pandas; Structured Query Language; Python; sklearn,2026-06-09T02:26:37
+C0123,Frontend Developer,BS Software Engineering,0,1,REST; NodeJS; MS Excel; Stats,2026-06-21T14:19:42
+C0124,ML Engineer,BS Information Technology,5,0,TF; Scikit Learn; PyTorch; python 3,2026-03-16T21:56:52
+C0125,Data Analyst,BS Data Science,8,0,Power BI; MS Excel; Pandas; NLP; PyTorch,2026-01-30T00:35:09
+C0126,AI Engineer,BS Software Engineering,1,0,Retrieval Augmented Generation; lang chain; NODEJS,2026-05-10T17:43:33
+C0127,AI Engineer,BS Data Science,1,0,PYTHON3; REST; PyTorch; Lang Chain; natural language processing; postgres; Pandas,2026-03-11T00:56:50
+C0128,Backend Developer,BS Computer Science,0,1,postgres; AWS; Statistics,2026-01-10T05:50:31
+C0129,Data Analyst,MS Computer Science,8,0,SQL; Statistics; Pandas; Python; Power BI; Excel,2026-02-17T08:29:57
+C0130,ML Engineer,BS Data Science,2,0,git; SQL; Amazon Web Services; TensorFlow; Deep Learning; python3; RAG; JS,2026-04-11T17:06:48
+C0131,AI Engineer,MS Computer Science,1,0,torch; FastAPI,2026-06-21T23:34:16
+C0132,Backend Developer,BS Computer Science,2,0,Fast API; Node; Git/GitHub; Pandas,2026-02-28T22:48:48
+C0133,AI Engineer,BS Software Engineering,7,0,Python 3; RAG; REST APIs; nlp; git; LANGCHAIN,2026-05-08T02:52:24
+C0134,ML Engineer,BS Information Technology,0,1,TF; ML; Amazon Web Services; Git; Statistics; Node.js,2026-03-14T22:11:27
+C0135,Frontend Developer,BS Software Engineering,2,0,ReactJS; nodejs,2026-05-10T02:47:20
+C0136,Backend Developer,MS Computer Science,7,0,SQL; PYTHON; Node; AWS; Postgres; RESTful APIs; dl,2026-04-26T03:50:43
+C0137,AI Engineer,BS Software Engineering,7,0,git; langchain; NLP; REST APIS; torch; scikit learn; SQL,2026-06-13T13:44:24
+C0138,Data Analyst,BS Software Engineering,0,1,Stats; PostgreSQL; Python; JAVASCRIPT; RAG,2026-04-07T18:20:14
+C0139,Frontend Developer,BS Information Technology,5,0,Git/GitHub; REST; Pandas,2026-05-30T04:08:51
+C0140,Frontend Developer,BS Computer Science,4,0,Node.js; React.js; REST; FastAPI,2026-05-03T14:58:32
+C0141,Data Analyst,BS Computer Science,1,0,Excel; statistics; SQL; Pandas; Python; React.js; scikit-learn,2026-01-20T20:05:22
+C0142,Data Analyst,MS Computer Science,5,0,Pandas; statistics; Python; SQL; Postgres; Power BI; RETRIEVAL AUGMENTED GENERATION; NLP,2026-01-20T13:59:45
+C0143,Backend Developer,BS Computer Science,4,0,AWS; fastapi; Python; Git/GitHub; Postgres; Node; Excel; PowerBI,2026-06-13T10:19:47
+C0144,Data Analyst,BS Data Science,4,0,PowerBI; Statistics; Python; js,2026-06-11T11:30:15
+C0145,Frontend Developer,BS Computer Science,4,0,Git; JavaScript; rest apis; Node; amazon web services; Deep Learning,2026-03-24T00:10:08
+C0146,AI Engineer,MS Computer Science,8,0,Lang Chain; REST APIs; Fast API,2026-06-05T11:16:10
+C0147,ML Engineer,BS Software Engineering,8,0,Amazon Web Services; torch; Fast API,2026-04-21T02:03:21
+C0148,ML Engineer,BS Information Technology,7,0,aws; TENSORFLOW; PyTorch; Git; python3; ML,2026-04-29T21:39:28
+C0149,Frontend Developer,BS Software Engineering,6,0,JavaScript; ReactJS; Excel,2026-02-25T08:36:58
+C0150,Data Analyst,BS Computer Science,7,0,PostgreSQL; STRUCTURED QUERY LANGUAGE; ML,2026-01-21T00:24:19
+C0151,ML Engineer,BS Software Engineering,6,0,TF; Git/GitHub; AWS,2026-01-24T01:56:10
+C0152,Data Analyst,BS Data Science,0,1,SQL; EXCEL; RESTful APIs; DL,2026-05-13T18:35:39
+C0153,ML Engineer,BS Information Technology,6,0,python; Amazon Web Services; FastAPI,2026-03-25T23:31:46
+C0154,Frontend Developer,MS Computer Science,0,1,git/github; restful apis; React; Excel,2026-04-03T05:11:53
+C0155,AI Engineer,BS Data Science,5,0,FastAPI; Git; Lang Chain; Retrieval Augmented Generation; PyTorch; PYTHON3; ms excel; sklearn,2026-01-14T20:54:21
+C0156,Data Analyst,BS Information Technology,7,0,postgresql; Power BI; NLP,2026-02-10T02:18:53
+C0157,AI Engineer,BS Information Technology,7,0,python3; nlp; scikit-learn; react,2026-06-24T03:04:35
+C0158,Frontend Developer,BS Software Engineering,7,0,ReactJS; JavaScript; Node.js; REST; Git/GitHub,2026-02-24T06:19:48
+C0159,Backend Developer,MS Computer Science,4,0,Fast API; POSTGRESQL; python3; NodeJS; Git; Structured Query Language; DL; NLP,2026-03-29T02:03:21
+C0160,AI Engineer,BS Software Engineering,5,0,RAG; TORCH; Python; ReactJS; JavaScript,2026-06-20T00:34:49
+C0161,ML Engineer,BS Information Technology,4,0,scikit-learn; Amazon Web Services; Machine Learning; Git; STRUCTURED QUERY LANGUAGE; pytorch; PostgreSQL,2026-04-17T19:15:14
+C0162,Frontend Developer,BS Information Technology,7,0,RESTful APIs; Git/GitHub; React; nodejs; Natural Language Processing; fastapi,2026-04-05T17:04:10
+C0163,Backend Developer,BS Information Technology,0,1,git; python3; RESTful APIs; dl,2026-06-24T19:36:53
+C0164,ML Engineer,MS Computer Science,0,1,ML; TF; Pandas,2026-04-02T02:22:35
+C0165,Frontend Developer,BS Information Technology,7,0,ReactJS; Git/GitHub; MS Excel,2026-06-24T03:20:47
+C0166,Backend Developer,BS Software Engineering,5,0,Fast API; POSTGRESQL; AWS; git/github; NODEJS,2026-05-07T14:08:38
+C0167,ML Engineer,BS Data Science,1,0,python3; ML; SQL; Amazon Web Services; Git/GitHub; Deep Learning; EXCEL,2026-01-23T15:41:37
+C0168,ML Engineer,MS Computer Science,0,1,sklearn; AWS; DL; TF; python3; PyTorch; Pandas; natural language processing,2026-03-26T09:45:41
+C0169,Data Analyst,MS Computer Science,0,1,MS EXCEL; postgres,2026-06-29T19:38:10
+C0170,AI Engineer,BS Software Engineering,5,0,PyTorch; NLP; MS Excel,2026-06-17T00:02:49
+C0171,Frontend Developer,BS Computer Science,1,0,React; git; javascript,2026-01-27T08:57:04
+C0172,Frontend Developer,BS Information Technology,4,0,ReactJS; REST; JavaScript; Git/GitHub; nodejs,2026-06-26T18:10:13
+C0173,AI Engineer,BS Information Technology,8,0,rest apis; GIT/GITHUB,2026-05-26T13:03:10
+C0174,Data Analyst,BS Computer Science,1,0,Statistics; python 3; MS Excel; powerbi; javascript,2026-01-09T12:59:23
+C0175,Frontend Developer,BS Data Science,1,0,Node; REST; ReactJS; Git/GitHub; JavaScript; statistics,2026-01-31T20:01:28
+C0176,AI Engineer,BS Software Engineering,0,1,NLP; PyTorch; Retrieval Augmented Generation; Git/GitHub; python 3; fast api; Stats,2026-05-01T00:41:07
+C0177,ML Engineer,MS Computer Science,4,0,tensorflow; Git/GitHub; dl; AWS,2026-05-06T06:55:39
+C0178,Data Analyst,BS Information Technology,5,0,MS Excel; Statistics; Structured Query Language; POSTGRESQL; RAG; JS,2026-01-22T12:07:26
+C0179,AI Engineer,MS Computer Science,3,0,Natural Language Processing; git/github; REST APIs; Fast API; ReactJS,2026-06-17T07:58:12
+C0180,Frontend Developer,BS Software Engineering,4,0,JS; Git/GitHub; RESTful APIs; React; node.js,2026-03-11T09:58:46
+C0181,Frontend Developer,BS Computer Science,3,0,GIT/GITHUB; React.js; retrieval augmented generation; SQL,2026-04-09T10:21:22
+C0182,Data Analyst,BS Computer Science,4,0,PostgreSQL; Power BI; Pandas,2026-02-21T15:58:42
+C0183,ML Engineer,MS Computer Science,1,0,SQL; python3; ReactJS; NodeJS,2026-03-25T20:51:07
+C0184,Frontend Developer,BS Information Technology,8,0,JAVASCRIPT; REST APIS; react; Git; nodejs; LangChain; Natural Language Processing,2026-05-09T09:12:08
+C0185,AI Engineer,BS Computer Science,2,0,torch; Git/GitHub,2026-01-02T00:46:38
+C0186,Frontend Developer,BS Software Engineering,6,0,git/github; Node; REST; JavaScript; RAG; postgresql,2026-01-02T13:24:54
+C0187,ML Engineer,BS Data Science,2,0,amazon web services; SQL; Python; DL; TensorFlow; ReactJS,2026-04-21T18:45:41
+C0188,Data Analyst,BS Computer Science,3,0,Structured Query Language; POSTGRESQL; Python; stats; MS Excel; Power BI,2026-03-02T13:00:26
+C0189,Data Analyst,BS Computer Science,2,0,Postgres; PowerBI; statistics; Pandas; RAG,2026-06-23T22:10:35
+C0190,Data Analyst,BS Information Technology,0,1,Python; PowerBI; MS Excel; Stats; POSTGRESQL; PANDAS,2026-01-30T07:33:51
+C0191,ML Engineer,BS Data Science,3,0,ML; aws; python3; TF; PyTorch; DL; React; RAG,2026-03-21T15:47:33
+C0192,AI Engineer,BS Data Science,3,0,Retrieval Augmented Generation; torch; Lang Chain; REST; Deep Learning,2026-01-13T13:05:59
+C0193,Data Analyst,BS Computer Science,8,0,PowerBI; pandas; excel; Postgres; sql; tf; AWS,2026-04-24T18:11:55
+C0194,Backend Developer,BS Data Science,8,0,REST APIs; SQL; FASTAPI; SCIKIT-LEARN; RAG,2026-04-05T22:44:09
+C0195,Backend Developer,BS Data Science,0,1,Git; RESTful APIs; Statistics,2026-01-23T02:46:17
+C0196,Data Analyst,BS Computer Science,2,0,STRUCTURED QUERY LANGUAGE; MS Excel; power bi; Pandas; Stats; python; Node.js,2026-01-07T12:33:49
+C0197,Frontend Developer,BS Computer Science,5,0,rest; JS; NODE.JS; react.js; Git; Pandas; Statistics,2026-06-18T15:00:18
+C0198,Data Analyst,BS Software Engineering,0,1,PostgreSQL; python3,2026-03-23T12:52:04
+C0199,Backend Developer,BS Information Technology,5,0,restful apis; PostgreSQL; NLP; machine learning,2026-06-27T20:41:55
+C0200,Backend Developer,BS Software Engineering,5,0,NODE; Amazon Web Services; POSTGRES; Git; RESTful APIs; FastAPI; LangChain; MS EXCEL,2026-05-26T05:26:04
+C0201,AI Engineer,BS Data Science,1,0,Natural Language Processing; LANG CHAIN; Statistics; powerbi,2026-02-23T04:31:59
+C0202,AI Engineer,BS Information Technology,5,0,nlp; FastAPI; python 3; Retrieval Augmented Generation; AWS; EXCEL,2026-01-13T11:07:23
+C0203,ML Engineer,BS Information Technology,4,0,Git/GitHub; Amazon Web Services; PyTorch; deep learning; Machine Learning; scikit-learn; PowerBI,2026-01-23T00:51:41
+C0204,ML Engineer,BS Software Engineering,6,0,AWS; sklearn; postgres,2026-05-15T02:05:43
+C0205,Backend Developer,BS Information Technology,6,0,FAST API; python3; Postgres; GIT; SQL; AWS; STATS,2026-05-11T00:33:55
+C0206,Backend Developer,BS Software Engineering,5,0,SQL; Postgres; git; Python 3; restful apis; Node; stats,2026-01-01T07:34:31
+C0207,Frontend Developer,MS Computer Science,4,0,REACT.JS; javascript; POSTGRES,2026-01-26T22:58:11
+C0208,ML Engineer,BS Computer Science,5,0,Structured Query Language; Python; AWS; Machine Learning,2026-03-11T00:20:16
+C0209,Backend Developer,BS Software Engineering,8,0,postgresql; fast api; sql; Machine Learning,2026-04-05T07:35:38
+C0210,ML Engineer,BS Information Technology,5,0,tf; python3; ML,2026-05-21T06:10:20
+C0211,Data Analyst,BS Information Technology,0,1,Statistics; Excel; python3; pandas; DL,2026-04-10T06:20:37
+C0212,ML Engineer,BS Information Technology,5,0,deep learning; scikit-learn; Python; torch; TF; Pandas; Stats,2026-06-30T11:43:43
+C0213,Frontend Developer,BS Software Engineering,0,1,nodejs; REST APIs; Git/GitHub; ReactJS; Excel,2026-01-07T00:58:56
+C0214,Backend Developer,BS Data Science,0,1,python 3; Git/GitHub; PostgreSQL; RESTful APIs; Fast API,2026-01-21T01:47:21
+C0215,AI Engineer,MS Computer Science,0,1,REST; rag; Git/GitHub; PyTorch; Pandas,2026-02-05T10:43:41
+C0216,AI Engineer,BS Computer Science,1,0,RAG; NLP; Fast API; Python 3; GIT; scikit-learn; JS,2026-02-10T01:17:02
+C0217,AI Engineer,BS Software Engineering,2,0,RESTful APIs; NLP; Lang Chain; rag; FAST API; ms excel; SQL,2026-06-27T03:10:02
+C0218,ML Engineer,BS Information Technology,6,0,MACHINE LEARNING; TensorFlow; torch; aws,2026-06-29T23:14:40
+C0219,AI Engineer,MS Computer Science,2,0,torch; Git; FAST API; NLP; REST APIs; NodeJS; TF,2026-06-17T06:23:08
+C0220,ML Engineer,MS Computer Science,6,0,sklearn; Structured Query Language; JS; RESTful APIs,2026-05-25T02:21:44
+C0221,Data Analyst,BS Data Science,8,0,statistics; python3; EXCEL; RESTful APIs,2026-01-29T15:43:15
+C0222,Frontend Developer,BS Data Science,0,1,ReactJS; JavaScript; NODEJS; Git; REST; LangChain; Natural Language Processing,2026-01-17T11:06:45
+C0223,Data Analyst,BS Information Technology,3,0,Structured Query Language; Stats; Python 3; PANDAS; Natural Language Processing; TensorFlow,2026-06-16T04:47:43
+C0224,ML Engineer,MS Computer Science,0,1,torch; DL; structured query language; sklearn; Node,2026-01-11T14:54:56
+C0225,ML Engineer,BS Computer Science,6,0,Python 3; PYTORCH; tensorflow; ML; amazon web services; Deep Learning; Lang Chain,2026-03-18T14:21:40
+C0226,AI Engineer,BS Software Engineering,0,1,NLP; PyTorch; PYTHON3; PowerBI; Structured Query Language,2026-05-16T05:18:17
+C0227,Data Analyst,BS Information Technology,3,0,Postgres; Excel; Statistics; PANDAS; python; POWERBI,2026-03-10T18:53:18
+C0228,AI Engineer,BS Information Technology,5,0,PyTorch; git/github; restful apis; Python; AWS; dl,2026-06-12T08:51:59
+C0229,Frontend Developer,BS Computer Science,7,0,JS; REST; React.js; Node.js; git/github; Stats; FastAPI,2026-02-14T04:11:16
+C0230,ML Engineer,BS Software Engineering,1,0,tensorflow; DL; Machine Learning; torch; Python; RAG,2026-05-26T22:07:14
+C0231,Backend Developer,MS Computer Science,7,0,Amazon Web Services; PostgreSQL; Git; Python 3; sql; Fast API; Retrieval Augmented Generation,2026-04-19T07:48:59
+C0232,Frontend Developer,BS Information Technology,7,0,React.js; JS; NodeJS; Git/GitHub; Scikit Learn; PostgreSQL,2026-02-02T18:48:09
+C0233,Backend Developer,BS Information Technology,0,1,structured query language; RESTful APIs; PostgreSQL; ML,2026-05-14T09:03:29
+C0234,Frontend Developer,BS Data Science,6,0,Node.js; git; Structured Query Language,2026-03-12T18:17:14
+C0235,Data Analyst,MS Computer Science,7,0,POWER BI; Stats; Structured Query Language; Scikit Learn,2026-05-12T08:14:58
+C0236,ML Engineer,BS Software Engineering,3,0,ML; Structured Query Language; Amazon Web Services; tensorflow; SCIKIT-LEARN,2026-01-14T05:57:29
+C0237,ML Engineer,MS Computer Science,3,0,machine learning; Python 3; DL; RAG; ReactJS,2026-04-01T11:29:06
+C0238,Frontend Developer,BS Software Engineering,8,0,Git; NODE.JS; RAG; Stats,2026-01-08T10:56:16
+C0239,ML Engineer,MS Computer Science,7,0,scikit-learn; sql; Git/GitHub; PYTHON3; AMAZON WEB SERVICES; Machine Learning; RESTful APIs,2026-02-01T20:59:59
+C0240,AI Engineer,BS Information Technology,1,0,GIT/GITHUB; PyTorch; Lang Chain; Pandas; dl,2026-03-03T14:08:53
+C0241,Frontend Developer,BS Data Science,5,0,Git/GitHub; Node.js; React; Stats,2026-03-22T10:25:50
+C0242,Data Analyst,BS Software Engineering,8,0,Python 3; Pandas,2026-06-15T19:45:40
+C0243,Frontend Developer,BS Software Engineering,3,0,React.js; RESTful APIs; Git; Node; JavaScript; Power BI; DL,2026-02-25T19:22:08
+C0244,AI Engineer,BS Data Science,6,0,Lang Chain; Git; RESTful APIs,2026-03-26T14:00:18
+C0245,Data Analyst,MS Computer Science,2,0,Postgres; PANDAS; python,2026-03-10T19:35:37
+C0246,Data Analyst,BS Information Technology,0,1,PostgreSQL; Statistics; pandas; GIT,2026-03-31T14:31:45
+C0247,AI Engineer,BS Computer Science,8,0,Git/GitHub; retrieval augmented generation,2026-04-14T11:10:05
+C0248,Frontend Developer,BS Data Science,0,1,React; nodejs; JS; git/github; Excel,2026-04-28T12:21:39
+C0249,AI Engineer,BS Software Engineering,7,0,python; Fast API; Git; Node,2026-02-14T01:53:10
+C0250,Frontend Developer,BS Information Technology,6,0,ReactJS; Git; RESTful APIs; JavaScript; scikit-learn,2026-05-24T11:38:32
+C0251,Backend Developer,BS Computer Science,7,0,Git; Python 3; FastAPI; sql; NODE.JS; AMAZON WEB SERVICES; pytorch,2026-05-27T15:48:31
+C0252,AI Engineer,BS Software Engineering,5,0,LangChain; NATURAL LANGUAGE PROCESSING; torch; REST; RAG; Python; Stats; Postgres,2026-02-01T10:13:08
+C0253,Data Analyst,BS Data Science,3,0,Power BI; STRUCTURED QUERY LANGUAGE,2026-05-15T13:14:22
+C0254,Backend Developer,BS Computer Science,8,0,PostgreSQL; GIT; rest; Node; python 3,2026-03-17T02:31:00
+C0255,Backend Developer,BS Software Engineering,5,0,Git/GitHub; RESTful APIs; PostgreSQL; FastAPI; Structured Query Language; TF,2026-06-24T08:37:02
+C0256,Data Analyst,BS Computer Science,8,0,PowerBI; Excel; python3; SQL,2026-02-01T11:39:19
+C0257,Data Analyst,MS Computer Science,5,0,Stats; Pandas; MS Excel; Python 3; Postgres,2026-04-25T07:40:38
+C0258,AI Engineer,MS Computer Science,4,0,fastapi; REST APIs; lang chain; PyTorch; Python; SQL,2026-03-19T11:36:11
+C0259,Backend Developer,BS Information Technology,4,0,Node; PostgreSQL; Fast API; Python; SQL,2026-02-13T06:26:04
+C0260,Data Analyst,BS Computer Science,7,0,PostgreSQL; Power BI; Stats; SQL; PyTorch; RAG,2026-03-20T05:06:15
+C0261,ML Engineer,MS Computer Science,2,0,Deep Learning; ML; scikit-learn; torch; ReactJS; Fast API,2026-01-08T08:40:06
+C0262,ML Engineer,BS Computer Science,4,0,DL; torch; ML; aws; Natural Language Processing,2026-03-04T01:42:36
+C0263,AI Engineer,BS Software Engineering,0,1,RAG; python; Fast API; PyTorch; REST APIs,2026-01-24T08:25:03
+C0264,ML Engineer,BS Software Engineering,0,1,git/github; MACHINE LEARNING; AWS; scikit-learn; STRUCTURED QUERY LANGUAGE; JS; Stats,2026-03-27T03:02:23
+C0265,Backend Developer,MS Computer Science,0,1,rest apis; NodeJS; python3; FAST API; SQL; power bi; Pandas,2026-03-24T06:49:57
+C0266,Frontend Developer,BS Computer Science,3,0,REST; GIT; JavaScript,2026-01-27T00:58:07
+C0267,AI Engineer,BS Data Science,1,0,nlp; git/github; TORCH; RAG,2026-02-25T06:18:04
+C0268,Backend Developer,BS Information Technology,0,1,Node.js; Fast API; Structured Query Language; postgres,2026-03-11T04:15:29
+C0269,Data Analyst,BS Data Science,3,0,MS EXCEL; PowerBI; DL,2026-04-29T03:51:22
+C0270,AI Engineer,BS Data Science,4,0,RETRIEVAL AUGMENTED GENERATION; NLP; FastAPI; machine learning; structured query language,2026-01-30T13:25:57
+C0271,Frontend Developer,BS Computer Science,0,1,Git/GitHub; REST; React; NODE.JS; JavaScript,2026-01-26T23:14:57
+C0272,Backend Developer,BS Computer Science,2,0,PYTHON3; GIT/GITHUB; Structured Query Language,2026-03-19T23:35:17
+C0273,Frontend Developer,BS Information Technology,3,0,nodejs; Git; React; ML; sklearn,2026-05-05T00:20:30
+C0274,Backend Developer,BS Computer Science,0,1,GIT; Node; Fast API; python3; Postgres; rest apis; PyTorch,2026-06-09T04:19:09
+C0275,ML Engineer,BS Data Science,6,0,torch; SQL; Stats,2026-05-19T17:06:07
+C0276,Backend Developer,BS Data Science,7,0,fast api; Structured Query Language; Git; aws,2026-03-09T17:15:37
+C0277,AI Engineer,BS Computer Science,3,0,langchain; retrieval augmented generation; PostgreSQL; JavaScript,2026-05-29T13:03:50
+C0278,ML Engineer,BS Computer Science,0,1,PyTorch; amazon web services,2026-04-30T10:25:23
+C0279,Frontend Developer,BS Computer Science,2,0,Node.js; Git; React; STRUCTURED QUERY LANGUAGE; LangChain,2026-01-17T13:34:31
+C0280,AI Engineer,BS Software Engineering,1,0,natural language processing; RESTful APIs; lang chain; FAST API; RAG; JAVASCRIPT; scikit-learn,2026-03-01T08:39:37
+C0281,Frontend Developer,BS Software Engineering,2,0,git; JS; ReactJS; Node,2026-05-05T21:58:04
+C0282,Data Analyst,BS Software Engineering,8,0,pandas; STATS; PostgreSQL; POWER BI; Excel,2026-03-18T01:38:44
+C0283,Data Analyst,BS Computer Science,6,0,Python; EXCEL; postgres; Stats; Natural Language Processing; AWS,2026-03-13T22:51:57
+C0284,Backend Developer,BS Computer Science,7,0,Python 3; Structured Query Language; NODEJS; amazon web services; Git/GitHub; restful apis,2026-03-14T16:14:42
+C0285,Frontend Developer,BS Data Science,0,1,JavaScript; React.js; AWS,2026-02-28T00:51:05
+C0286,AI Engineer,BS Software Engineering,2,0,Fast API; LangChain; Python; git; Node.js; PostgreSQL,2026-04-12T20:01:45
+C0287,Data Analyst,BS Data Science,0,1,SQL; MS EXCEL; python3; PowerBI; Statistics; NLP,2026-02-21T08:00:50
+C0288,ML Engineer,MS Computer Science,4,0,Git/GitHub; DL; TensorFlow; scikit-learn; excel; POWER BI,2026-03-30T23:23:18
+C0289,Data Analyst,BS Software Engineering,6,0,Statistics; Structured Query Language; Power BI; python3; Pandas; Machine Learning,2026-03-28T06:21:28
+C0290,Data Analyst,BS Computer Science,6,0,sql; Python 3; PANDAS; DL,2026-04-30T11:49:17
+C0291,Backend Developer,BS Computer Science,1,0,SQL; fastapi; Amazon Web Services; PowerBI,2026-01-28T14:16:56
+C0292,Frontend Developer,BS Information Technology,6,0,git; Node.js; React.js; JS; REST,2026-01-25T17:15:11
+C0293,Backend Developer,BS Computer Science,1,0,PostgreSQL; SQL; Statistics,2026-04-04T22:50:56
+C0294,Data Analyst,MS Computer Science,2,0,Python 3; SQL; ML; NODE,2026-02-15T10:50:18
+C0295,ML Engineer,BS Information Technology,8,0,Scikit Learn; Deep Learning; tensorflow; ML; AWS; Python 3; Pandas; Node,2026-03-26T01:21:43
+C0296,AI Engineer,MS Computer Science,6,0,lang chain; Python; Retrieval Augmented Generation; REST APIs; git/github; Fast API; Amazon Web Services; EXCEL,2026-06-01T21:04:49
+C0297,Data Analyst,BS Computer Science,1,0,Excel; Python; PowerBI; Postgres; SQL; Stats; sklearn,2026-02-15T19:07:25
+C0298,Data Analyst,BS Software Engineering,3,0,Stats; python3; MS Excel; PyTorch,2026-06-26T19:54:52
+C0299,ML Engineer,BS Information Technology,3,0,scikit-learn; Deep Learning; PYTHON 3; GIT; TORCH; FastAPI; Statistics,2026-03-14T11:06:39
+C0300,Frontend Developer,BS Information Technology,5,0,JavaScript; React.js; Structured Query Language; FastAPI,2026-05-31T21:40:35

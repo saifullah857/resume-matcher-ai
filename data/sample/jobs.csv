@@ -1,0 +1,61 @@
+job_id,title,role,min_experience_years,required_skills,preferred_skills,posted_at
+J001,Senior ML Engineer,ML Engineer,5,DL; Amazon Web Services; STRUCTURED QUERY LANGUAGE,python3; TF,2026-01-14T21:19:09
+J002,Senior Backend Developer,Backend Developer,5,Git; Structured Query Language; REST APIs,POSTGRES; Fast API,2026-01-17T02:03:16
+J003,Junior Data Analyst,Data Analyst,0,Python; excel; pandas,sql; PostgreSQL,2026-02-05T22:21:05
+J004,Junior Frontend Developer,Frontend Developer,0,ReactJS; Git/GitHub; NodeJS,JS; RESTful APIs,2026-02-15T04:50:53
+J005,Junior AI Engineer,AI Engineer,0,REST APIs; Git; nlp,LANG CHAIN; rag,2026-05-07T13:37:54
+J006,Junior Frontend Developer,Frontend Developer,0,REST APIs; javascript; Node,Git; reactjs,2026-01-01T23:14:32
+J007,Junior Frontend Developer,Frontend Developer,0,reactjs; Git/GitHub; RESTful APIs,Node; JavaScript,2026-04-03T22:43:03
+J008,Mid Data Analyst,Data Analyst,2,stats; python3; Postgres,Pandas; PowerBI,2026-01-25T06:19:14
+J009,Mid AI Engineer,AI Engineer,2,RAG; python3; FastAPI,Natural Language Processing; LANGCHAIN,2026-01-07T08:02:43
+J010,Junior AI Engineer,AI Engineer,0,python3; Git/GitHub; Retrieval Augmented Generation,Natural Language Processing; Lang Chain,2026-01-01T19:49:35
+J011,Senior AI Engineer,AI Engineer,5,rest apis; RAG; natural language processing,FastAPI; git/github,2026-05-28T22:16:16
+J012,Junior Backend Developer,Backend Developer,0,Git; AMAZON WEB SERVICES; python3,Fast API; Structured Query Language,2026-03-17T09:42:25
+J013,Mid Data Analyst,Data Analyst,2,power bi; MS Excel; Postgres,sql; Pandas,2026-04-16T15:14:08
+J014,Junior Frontend Developer,Frontend Developer,0,nodejs; ReactJS; REST APIs,Git/GitHub; JavaScript,2026-03-01T23:28:17
+J015,Junior AI Engineer,AI Engineer,0,Fast API; REST APIs; torch,RAG; nlp,2026-03-14T06:00:09
+J016,Senior Data Analyst,Data Analyst,5,Pandas; Python; Postgres,MS EXCEL; Power BI,2026-06-16T17:45:36
+J017,Mid AI Engineer,AI Engineer,2,Git/GitHub; Lang Chain; PyTorch,Retrieval Augmented Generation; fast api,2026-06-09T06:09:55
+J018,Senior AI Engineer,AI Engineer,5,PyTorch; Natural Language Processing; FastAPI,Python; Git,2026-01-03T17:09:18
+J019,Junior ML Engineer,ML Engineer,0,AWS; TF; torch,scikit-learn; GIT,2026-01-07T02:12:38
+J020,Junior Frontend Developer,Frontend Developer,0,Git; REST; NodeJS,React; js,2026-04-01T07:02:02
+J021,Mid Data Analyst,Data Analyst,2,Pandas; Structured Query Language; Statistics,POWERBI; PostgreSQL,2026-02-10T07:19:30
+J022,Senior Frontend Developer,Frontend Developer,5,git; React.js; RESTful APIs,NodeJS; JS,2026-01-14T00:00:21
+J023,Junior AI Engineer,AI Engineer,0,python3; LangChain; Fast API,Retrieval Augmented Generation; nlp,2026-04-07T01:32:55
+J024,Junior Data Analyst,Data Analyst,0,Structured Query Language; PowerBI; POSTGRES,Pandas; Python,2026-06-06T21:54:11
+J025,Mid AI Engineer,AI Engineer,2,GIT/GITHUB; PyTorch; Fast API,REST; Lang Chain,2026-03-07T18:34:35
+J026,Junior Backend Developer,Backend Developer,0,Git; REST; python3,Fast API; Amazon Web Services,2026-02-14T21:32:32
+J027,Mid Frontend Developer,Frontend Developer,2,Git/GitHub; nodejs; restful apis,React; js,2026-05-05T11:15:27
+J028,Mid Frontend Developer,Frontend Developer,2,Git/GitHub; rest; ReactJS,Node.js; JS,2026-02-02T00:06:42
+J029,Mid Backend Developer,Backend Developer,2,Git/GitHub; rest; Amazon Web Services,Python; Node.js,2026-01-08T04:50:16
+J030,Mid ML Engineer,ML Engineer,2,Deep Learning; SQL; pytorch,ML; Scikit Learn,2026-05-10T09:06:53
+J031,Mid ML Engineer,ML Engineer,2,torch; scikit-learn; TensorFlow,DL; Python,2026-06-22T01:01:19
+J032,Senior Backend Developer,Backend Developer,5,Python; Fast API; structured query language,Postgres; AWS,2026-02-15T00:06:22
+J033,Mid ML Engineer,ML Engineer,2,Structured Query Language; pytorch; Git/GitHub,DL; PYTHON,2026-02-12T18:21:55
+J034,Senior Data Analyst,Data Analyst,5,stats; PowerBI; Postgres,Python 3; Structured Query Language,2026-04-30T10:43:52
+J035,Mid AI Engineer,AI Engineer,2,Retrieval Augmented Generation; LangChain; python 3,REST; Git,2026-06-28T21:27:37
+J036,Mid Frontend Developer,Frontend Developer,2,reactjs; JavaScript; Git,REST APIs; nodejs,2026-02-17T21:09:25
+J037,Senior Backend Developer,Backend Developer,5,python3; Git/GitHub; Structured Query Language,rest apis; aws,2026-05-04T23:35:14
+J038,Senior AI Engineer,AI Engineer,5,restful apis; langchain; FastAPI,Git/GitHub; Natural Language Processing,2026-02-22T04:47:40
+J039,Senior Frontend Developer,Frontend Developer,5,Node.js; REACT; rest apis,Git; JavaScript,2026-06-29T06:56:13
+J040,Mid Frontend Developer,Frontend Developer,2,restful apis; JavaScript; Git/GitHub,React.js; node.js,2026-01-16T06:03:59
+J041,Junior AI Engineer,AI Engineer,0,langchain; Python; NLP,REST APIs; PyTorch,2026-01-17T07:29:33
+J042,Senior Backend Developer,Backend Developer,5,fastapi; SQL; AWS,Node; RESTful APIs,2026-05-19T03:01:11
+J043,Senior AI Engineer,AI Engineer,5,python3; torch; FAST API,Git/GitHub; Lang Chain,2026-03-29T03:48:18
+J044,Mid Data Analyst,Data Analyst,2,Stats; Python; Pandas,POSTGRESQL; power bi,2026-03-26T08:53:14
+J045,Junior Data Analyst,Data Analyst,0,PYTHON3; Excel; Postgres,Structured Query Language; PowerBI,2026-05-17T11:18:39
+J046,Senior Backend Developer,Backend Developer,5,Amazon Web Services; structured query language; RESTful APIs,Git; Fast API,2026-02-12T21:10:27
+J047,Mid Data Analyst,Data Analyst,2,Pandas; POSTGRES; Stats,Structured Query Language; python,2026-04-21T17:23:09
+J048,Junior Backend Developer,Backend Developer,0,AMAZON WEB SERVICES; Git; Python 3,PostgreSQL; Fast API,2026-03-16T04:14:34
+J049,Mid Frontend Developer,Frontend Developer,2,Node; REST; ReactJS,JS; Git,2026-01-21T23:52:29
+J050,Junior Data Analyst,Data Analyst,0,Structured Query Language; Excel; PostgreSQL,Power BI; Stats,2026-01-25T15:37:21
+J051,Senior Frontend Developer,Frontend Developer,5,JS; REST; git,Node.js; ReactJS,2026-04-19T04:36:03
+J052,Mid AI Engineer,AI Engineer,2,LangChain; FastAPI; RESTful APIs,RAG; Git/GitHub,2026-06-14T02:31:35
+J053,Junior Data Analyst,Data Analyst,0,python 3; POWERBI; Structured Query Language,Statistics; MS Excel,2026-04-12T15:45:16
+J054,Junior ML Engineer,ML Engineer,0,AWS; ML; Python 3,pytorch; TensorFlow,2026-05-29T08:15:37
+J055,Senior AI Engineer,AI Engineer,5,Python 3; rest; FastAPI,Git/GitHub; Lang Chain,2026-05-25T16:48:22
+J056,Mid Backend Developer,Backend Developer,2,FastAPI; python3; Git/GitHub,Postgres; NodeJS,2026-06-06T16:24:21
+J057,Junior Backend Developer,Backend Developer,0,Amazon Web Services; Python; Postgres,Node.js; Git,2026-05-03T17:13:18
+J058,Mid Backend Developer,Backend Developer,2,Structured Query Language; python3; PostgreSQL,Node; AWS,2026-01-28T20:05:48
+J059,Junior Frontend Developer,Frontend Developer,0,JavaScript; RESTful APIs; node,git/github; REACTJS,2026-01-22T12:46:12
+J060,Mid AI Engineer,AI Engineer,2,Natural Language Processing; pytorch; REST APIs,fast api; Git,2026-06-11T00:55:44
